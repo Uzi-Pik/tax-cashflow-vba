@@ -1,0 +1,19 @@
+[project]
+name = "Tax cash flow"
+entry = "UiBridge.OpenTaxWorkbench"
+
+[excel]
+path = "Tax-Cashflow.xlsm"
+
+[src]
+modules = "src/modules"
+classes = "src/classes"
+forms = "src/forms"
+workbook = "src/workbook"
+
+[userform]
+code_source = "sidecar"
+
+[lint]
+# These two entrypoints deliberately open a dialog for the workbook user.
+disabled_rules = ["VB007"]
