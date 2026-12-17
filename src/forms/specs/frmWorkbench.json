@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 1,
+  "kind": "xlflow.userform",
+  "basis": "designer",
+  "coordinateSystem": "points",
+  "form": {
+    "name": "frmWorkbench",
+    "caption": "Tax cash flow | Excel VBA",
+    "width": 889,
+    "height": 612,
+    "backColor": {
+      "kind": "rgb",
+      "value": "#FFFFFF"
+    }
+  },
+  "controls": [
+    {
+      "id": "lblTitle",
+      "name": "lblTitle",
+      "type": "Label",
+      "left": 14,
+      "top": 12,
+      "width": 708,
+      "height": 27,
+      "caption": "Tax cash flow",
+      "font": {
+        "name": "Arial",
+        "size": 20,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#251F21"
+      }
+    },
+    {
+      "id": "lblIntro",
+      "name": "lblIntro",
+      "type": "Label",
+      "left": 15,
+      "top": 43,
+      "width": 796,
+      "height": 17,
+      "caption": "Fictional cash ledger  /  six-month forecast  /  ILS",
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "lblFind",
+      "name": "lblFind",
+      "type": "Label",
+      "left": 14,
+      "top": 75,
+      "width": 200,
+      "height": 17,
+      "caption": "FIND A CLIENT",
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      }
+    },
+    {
+      "id": "txtSearch",
+      "name": "txtSearch",
+      "type": "TextBox",
+      "left": 14,
+      "top": 95,
+      "width": 222,
+      "height": 22,
+      "tabIndex": 0,
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false
+      }
+    },
+    {
+      "id": "lstClients",
+      "name": "lstClients",
+      "type": "ListBox",
+      "left": 14,
+      "top": 122,
+      "width": 222,
+      "height": 151,
+      "tabIndex": 1,
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": false
+      }
+    },
+    {
+      "id": "lblMatches",
+      "name": "lblMatches",
+      "type": "Label",
+      "left": 14,
+      "top": 276,
+      "width": 222,
+      "height": 15,
+      "caption": "",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "lblSettings",
+      "name": "lblSettings",
+      "type": "Label",
+      "left": 14,
+      "top": 307,
+      "width": 222,
+      "height": 17,
+      "caption": "FORECAST INPUTS",
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      }
+    },
+    {
+      "id": "lblInputRevenue",
+      "name": "lblInputRevenue",
+      "type": "Label",
+      "left": 14,
+      "top": 333,
+      "width": 147,
+      "height": 17,
+      "caption": "Receipt growth %",
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "txtRevenue",
+      "name": "txtRevenue",
+      "type": "TextBox",
+      "left": 166,
+      "top": 331,
+      "width": 70,
+      "height": 20,
+      "tabIndex": 2,
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      }
+    },
+    {
+      "id": "lblInputCost",
+      "name": "lblInputCost",
+      "type": "Label",
+      "left": 14,
+      "top": 360,
+      "width": 147,
+      "height": 17,
+      "caption": "Spending growth %",
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "txtCost",
+      "name": "txtCost",
+      "type": "TextBox",
+      "left": 166,
+      "top": 358,
+      "width": 70,
+      "height": 20,
+      "tabIndex": 3,
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      }
+    },
+    {
+      "id": "lblInputReserve",
+      "name": "lblInputReserve",
+      "type": "Label",
+      "left": 14,
+      "top": 387,
+      "width": 147,
+      "height": 17,
+      "caption": "Planning reserve %",
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "txtReserve",
+      "name": "txtReserve",
+      "type": "TextBox",
+      "left": 166,
+      "top": 385,
+      "width": 70,
+      "height": 20,
+      "tabIndex": 4,
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      }
+    },
+    {
+      "id": "lblInputShock",
+      "name": "lblInputShock",
+      "type": "Label",
+      "left": 14,
+      "top": 414,
+      "width": 147,
+      "height": 17,
+      "caption": "Scenario stress %",
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "txtShock",
+      "name": "txtShock",
+      "type": "TextBox",
+      "left": 166,
+      "top": 412,
+      "width": 70,
+      "height": 20,
+      "tabIndex": 5,
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      }
+    },
+    {
+      "id": "chkManual",
+      "name": "chkManual",
+      "type": "CheckBox",
+      "left": 14,
+      "top": 441,
+      "width": 145,
+      "height": 21,
+      "caption": "Use manual USD/ILS",
+      "tabIndex": 6,
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      }
+    },
+    {
+      "id": "txtFx",
+      "name": "txtFx",
+      "type": "TextBox",
+      "left": 166,
+      "top": 441,
+      "width": 70,
+      "height": 20,
+      "tabIndex": 7,
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false
+      }
+    },
+    {
+      "id": "cmdRun",
+      "name": "cmdRun",
+      "type": "CommandButton",
+      "left": 14,
+      "top": 471,
+      "width": 106,
+      "height": 27,
+      "caption": "Calculate",
+      "tabIndex": 8,
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#FFFFFF"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      }
+    },
+    {
+      "id": "cmdRefresh",
+      "name": "cmdRefresh",
+      "type": "CommandButton",
+      "left": 129,
+      "top": 471,
+      "width": 107,
+      "height": 27,
+      "caption": "Refresh BoI FX",
+      "tabIndex": 9
+    },
+    {
+      "id": "lblPrivate",
+      "name": "lblPrivate",
+      "type": "Label",
+      "left": 14,
+      "top": 508,
+      "width": 222,
+      "height": 34,
+      "caption": "Refresh sends no client data. Nothing is fetched when the workbook opens.",
+      "font": {
+        "name": "Arial",
+        "size": 8,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "lblSelection",
+      "name": "lblSelection",
+      "type": "Label",
+      "left": 251,
+      "top": 72,
+      "width": 613,
+      "height": 21,
+      "caption": "No calculated result",
+      "font": {
+        "name": "Arial",
+        "size": 12,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#251F21"
+      }
+    },
+    {
+      "id": "lblFx",
+      "name": "lblFx",
+      "type": "Label",
+      "left": 251,
+      "top": 95,
+      "width": 613,
+      "height": 15,
+      "caption": "",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "lblCardBase",
+      "name": "lblCardBase",
+      "type": "Label",
+      "left": 251,
+      "top": 118,
+      "width": 147,
+      "height": 19,
+      "caption": "  Base cash",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblBase",
+      "name": "lblBase",
+      "type": "Label",
+      "left": 251,
+      "top": 135,
+      "width": 147,
+      "height": 24,
+      "caption": "-",
+      "font": {
+        "name": "Arial",
+        "size": 13,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#251F21"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblCardLow",
+      "name": "lblCardLow",
+      "type": "Label",
+      "left": 405,
+      "top": 118,
+      "width": 147,
+      "height": 19,
+      "caption": "  Downside cash",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblLow",
+      "name": "lblLow",
+      "type": "Label",
+      "left": 405,
+      "top": 135,
+      "width": 147,
+      "height": 24,
+      "caption": "-",
+      "font": {
+        "name": "Arial",
+        "size": 13,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#251F21"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblCardReserveValue",
+      "name": "lblCardReserveValue",
+      "type": "Label",
+      "left": 559,
+      "top": 118,
+      "width": 147,
+      "height": 19,
+      "caption": "  Planning reserve",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblReserveValue",
+      "name": "lblReserveValue",
+      "type": "Label",
+      "left": 559,
+      "top": 135,
+      "width": 147,
+      "height": 24,
+      "caption": "-",
+      "font": {
+        "name": "Arial",
+        "size": 13,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#251F21"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblCardAfterReserve",
+      "name": "lblCardAfterReserve",
+      "type": "Label",
+      "left": 713,
+      "top": 118,
+      "width": 147,
+      "height": 19,
+      "caption": "  Base after reserve",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblAfterReserve",
+      "name": "lblAfterReserve",
+      "type": "Label",
+      "left": 713,
+      "top": 135,
+      "width": 147,
+      "height": 24,
+      "caption": "-",
+      "font": {
+        "name": "Arial",
+        "size": 13,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#251F21"
+      },
+      "backColor": {
+        "kind": "rgb",
+        "value": "#E8F2EE"
+      }
+    },
+    {
+      "id": "lblStats",
+      "name": "lblStats",
+      "type": "Label",
+      "left": 251,
+      "top": 167,
+      "width": 613,
+      "height": 18,
+      "caption": "",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "imgForecast",
+      "name": "imgForecast",
+      "type": "Image",
+      "left": 251,
+      "top": 190,
+      "width": 609,
+      "height": 248,
+      "pictureSizeMode": 3
+    },
+    {
+      "id": "lblMonthHead",
+      "name": "lblMonthHead",
+      "type": "Label",
+      "left": 251,
+      "top": 444,
+      "width": 310,
+      "height": 15,
+      "caption": "Month         Downside          Base           Upside        Reserve",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      }
+    },
+    {
+      "id": "lstMonths",
+      "name": "lstMonths",
+      "type": "ListBox",
+      "left": 251,
+      "top": 461,
+      "width": 315,
+      "height": 81,
+      "tabIndex": 10,
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": false
+      }
+    },
+    {
+      "id": "lblMatrixTitle",
+      "name": "lblMatrixTitle",
+      "type": "Label",
+      "left": 577,
+      "top": 442,
+      "width": 281,
+      "height": 15,
+      "caption": "6-MONTH SENSITIVITY | ILS",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": true
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#19685C"
+      }
+    },
+    {
+      "id": "lblMatrixHead",
+      "name": "lblMatrixHead",
+      "type": "Label",
+      "left": 577,
+      "top": 458,
+      "width": 281,
+      "height": 14,
+      "caption": "Stress             FX -5%          FX base            FX +5%",
+      "font": {
+        "name": "Arial",
+        "size": 8,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "lstMatrix",
+      "name": "lstMatrix",
+      "type": "ListBox",
+      "left": 577,
+      "top": 474,
+      "width": 281,
+      "height": 68,
+      "tabIndex": 11,
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": false
+      }
+    },
+    {
+      "id": "lblStatus",
+      "name": "lblStatus",
+      "type": "Label",
+      "left": 14,
+      "top": 552,
+      "width": 730,
+      "height": 29,
+      "caption": "",
+      "font": {
+        "name": "Arial",
+        "size": 9,
+        "bold": false
+      },
+      "foreColor": {
+        "kind": "rgb",
+        "value": "#585254"
+      }
+    },
+    {
+      "id": "cmdClose",
+      "name": "cmdClose",
+      "type": "CommandButton",
+      "left": 756,
+      "top": 553,
+      "width": 103,
+      "height": 25,
+      "caption": "Close",
+      "tabIndex": 12
+    }
+  ]
+}
